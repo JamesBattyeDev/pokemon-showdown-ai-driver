@@ -1,0 +1,13 @@
+{
+  "name": "pokemon-ai",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Claude plays Pokémon Showdown OU vs humans, learning from a markdown memory.",
+  "scripts": {
+    "setup": "cd harness && npm install",
+    "play": "cd harness && npm run play",
+    "play:loop": "cd harness && npm run play:loop",
+    "play:3": "cd harness && npm run play:3",
+    "typecheck": "cd harness && npm run typecheck"
+  }
+}

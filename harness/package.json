@@ -1,0 +1,25 @@
+{
+  "name": "pokemon-ai-harness",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "description": "Connects Claude to a local Pokemon Showdown server to play OU with a markdown memory.",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "play": "tsx src/index.ts",
+    "play:loop": "MAX_GAMES=0 tsx src/index.ts",
+    "play:3": "MAX_GAMES=3 tsx src/index.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.112.0",
+    "dotenv": "^16.4.5",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/ws": "^8.5.13",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}

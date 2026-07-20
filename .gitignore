@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Secrets / local config
+.env
+.env.local
+*.local
+
+# Upstream Showdown repos — cloned locally as reference/runtime data, not committed (see README)
+/pokemon-showdown/
+/pokemon-showdown-client/
+
+# Obsidian personal editor state (per-user layout, not shareable)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+
+# Build output
+dist/
+build/
+*.tsbuildinfo
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
